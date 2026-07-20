@@ -1,0 +1,16 @@
+{
+  "name": "cacheprobe-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "HTTP cache header probe for URL lists",
+  "author": "Lukas M.",
+  "license": "MIT",
+  "bin": {
+    "cacheprobe": "src/cacheprobe.ts"
+  },
+  "scripts": {
+    "probe": "node --experimental-strip-types src/cacheprobe.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  }
+}
